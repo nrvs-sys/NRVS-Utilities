@@ -1,0 +1,19 @@
+{
+    "name": "NRVS.Utilities.Editor",
+    "rootNamespace": "Nervous.Utilities.Editor",
+    "references": [
+        "GUID:ead118b427c67984ea6f5e87c6003204",
+        "GUID:437b2184bacff1240898755753882399"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
