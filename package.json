@@ -1,4 +1,11 @@
 {
   "name": "com.nervous-systems.nrvs.utilities",
-  "version": "0.0.1"
+  "version": "0.0.1",
+  "samples": [
+    {
+      "displayName": "Transition Overlay",
+      "description": "A fully functional transition overlay system for NRVS.",
+      "path": "Samples/TransitionOverlay"
+    }
+  ]
 }
