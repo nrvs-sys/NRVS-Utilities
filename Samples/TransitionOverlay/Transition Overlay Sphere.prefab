@@ -63,6 +63,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -84,9 +86,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!95 &8727923048334466969
 Animator:
@@ -119,13 +123,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 6335818082854010301}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2eda0a4a2e8442d4fad65e99ce1fd102, type: 3}
+  m_Script: {fileID: 11500000, guid: a85110c3480896d4ab6409ba26412cbf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   onActiveChanged:
     m_PersistentCalls:
       m_Calls: []
-  defaultColor: {r: 0, g: 0, b: 0, a: 1}
   defaultTransitionCurve:
     serializedVersion: 2
     m_Curve:
