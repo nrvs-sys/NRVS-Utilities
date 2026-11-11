@@ -1,3 +1,6 @@
+// Optional: only compiled when the RNGNeeds package (com.starphaselab.rngneeds) is installed.
+// NRVS_RNGNEEDS is set by a version define in NRVS.Utilities.Runtime.asmdef.
+#if NRVS_RNGNEEDS
 using RNGNeeds;
 using System.Collections;
 using System.Collections.Generic;
@@ -19,3 +22,4 @@ public class DiceBehavior : ScriptableObject
         return dice.ItemCount;
     }
 }
+#endif

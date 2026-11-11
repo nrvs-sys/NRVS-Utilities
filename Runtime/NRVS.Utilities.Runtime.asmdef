@@ -26,6 +26,12 @@
     "precompiledReferences": [],
     "autoReferenced": true,
     "defineConstraints": [],
-    "versionDefines": [],
+    "versionDefines": [
+        {
+            "name": "com.starphaselab.rngneeds",
+            "expression": "",
+            "define": "NRVS_RNGNEEDS"
+        }
+    ],
     "noEngineReferences": false
 }
